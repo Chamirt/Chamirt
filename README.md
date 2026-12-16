@@ -5,9 +5,9 @@
 
   <!-- 社群導流按鈕 -->
   <p>
-    <a href="https://x.com/你的X帳號"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-    <a href="https://www.threads.net/@你的Threads帳號"><img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" /></a>
-    <a href="https://makerworld.com/zh/@你的MakerWorld帳號"><img src="https://img.shields.io/badge/MakerWorld-00AE42?style=for-the-badge&logo=bambulab&logoColor=white" /></a>
+    <a href="https://x.com/Chamirt1"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+    <a href="https://www.threads.net/@zuoshi.diary"><img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" /></a>
+    <a href="https://makerworld.com/zh/@Chamirt_0513"><img src="https://img.shields.io/badge/MakerWorld-00AE42?style=for-the-badge&logo=bambulab&logoColor=white" /></a>
     <a href="https://你的Bento網址"><img src="https://img.shields.io/badge/Portfolio_&_Links-FF5A5F?style=for-the-badge&logo=linktree&logoColor=white" /></a>
   </p>
 </div>
